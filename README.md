@@ -54,6 +54,11 @@ CONTROLS
 
 VR SETTINGS MENU (hold both stick clicks 1.2 s): stick up / down = choose, left / right = change, A = do, B = close.
 
+Issues
+-
+- some graphical
+
+  
 Disable: to disable Mod rename winhttp.dll to winhttp.dll.bak
 
 [VR Mod Manager](https://github.com/King-EJ/VR-Mod-Manager/releases/tag/VRModManager)
